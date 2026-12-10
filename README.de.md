@@ -127,6 +127,20 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX Radio Windows gehört zu diesen GLX Programmgruppen:
+
+**GLX Radio** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-radio&type=repositories)
+- [GLX Radio macOS](https://github.com/Dreamdancer100/GLX-Radio-macOS) – Internetradio für macOS
+- [GLX Radio Nextcloud](https://github.com/Dreamdancer100/Nextcloud-GLX-Radio) – Internetradio in deiner Nextcloud
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 Copyright © 2026 GLX Tools – Gordon Lehmann. Alle Rechte vorbehalten.  

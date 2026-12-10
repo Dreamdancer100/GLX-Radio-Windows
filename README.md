@@ -108,6 +108,104 @@ You can test GLX Radio for 14 days with all features free of charge. After that 
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+As of GLX Radio Windows **0.2.1** (10.12.2026).
+
+### 📻 3 kinds of player
+
+| Player | What it looks like | Details |
+|---|---|---|
+| **Main window** | Split into boxes: player, station list, station info, most played | Logo, station name, current title, previous/next through your favorites, mute, volume, mini equalizer |
+| **Mini player** | Small window you can grab and move anywhere | "Always on top" with the pin, fold-out favorites list, output device via the speaker icon, remembers its position |
+| **Bar** (top bar player) | Drag the mini player to the top edge of the screen | Slim bar at the top that keeps its space free like the taskbar. Drag it down to release it |
+
+Mini player and bar are remote controls: the sound keeps playing in the main window even if you close them. All three show reception data (bitrate, codec, country, genre) and a ring around the station logo while loading.
+
+**Mini equalizer:** small bars below Previous, Play and Next show the real levels of the music, bass on the left, mids in the middle, treble on the right, in the color of your design.
+
+### 🔎 Finding stations
+
+- **Search** by station name or genre (for example rock, jazz, schlager, news) in your favorites and in the free station database **radio-browser.info** with more than 40,000 stations worldwide
+- **External radio stations:** the most popular German stations live from the database, with their own search and "Load more"
+- **10 starter stations** are already there on first start: 1LIVE · NDR 2 · Radio Hamburg · N-JOY · SWR3 · Bayern 3 · Antenne Bayern · Deutschlandfunk · radio ffn · bigFM
+
+### ⭐ Favorites, folders and your own stations
+
+- **Favorites** with the star, in your own order. Previous and Next step through exactly this order.
+- **Station folders** for sorting, for example by music style, region or mood. They appear in the sidebar on the left; "Favorites" still shows all stations.
+- **Own stations** with a stream link. Direct streams such as MP3 or AAC, and GLX Radio resolves these playlists itself:
+
+| Format | Extension |
+|---|---|
+| M3U | `.m3u` |
+| M3U8 | `.m3u8` |
+| PLS | `.pls` |
+| ASX | `.asx` |
+| XSPF | `.xspf` |
+
+- **Load playlists:** an m3u, m3u8 or pls file with many stations via File, via "Import" on the left, or simply drag it into the window. All stations go into a folder named after the file; duplicates are skipped.
+- **Station logos:** GLX Radio finds the logo itself (in radio-browser.info and on the station's website) and stores it in the logo folder. Or use an image link, an image from your PC or one from your logo folder. Without logos, GLX Radio shows the first letter on a colored tile.
+
+### ℹ️ Station info and statistics
+
+- **Station info:** genre, bitrate, codec, country, language and connection status
+- **Most played:** your most frequent stations with a counter
+- **Reconnect:** if the stream drops, GLX Radio reconnects by itself
+
+### 🎚️ Equalizer
+
+- **10 bands:** 31 Hz · 62 Hz · 125 Hz · 250 Hz · 500 Hz · 1 kHz · 2 kHz · 4 kHz · 8 kHz · 16 kHz, each ±12 dB
+- **Preamp**
+- **11 presets:** Flat · Rock · Pop · Jazz · Classical · Dance · Bass boost · Treble boost · Speech · Loudness · Night mode
+- **Own presets** saved under your own name
+
+### 🔊 Output device
+
+Speakers, headphones, Bluetooth, HDMI or USB, in the settings and in the mini player and bar via the speaker icon. GLX Radio remembers the device, keeps playing on the default device when it is unplugged and switches back by itself as soon as it returns.
+
+### ⌨️ Controls
+
+| Key | Action |
+|---|---|
+| Space | Play / pause |
+| Ctrl+→ / Ctrl+← | Next / previous favorite |
+| M | Mute on / off |
+| Ctrl+N | Own station |
+| Ctrl+F | Search |
+| F1 | Help |
+| Esc | Close menu or dialog |
+
+Plus the **media keys** on your keyboard and the **Windows media overlay** with station and title.
+
+### ⚙️ Settings (9 pages)
+
+| Page | What you set |
+|---|---|
+| **Design** | 12 designs: GLX Neon · Dark · Light · Black · Ocean · Forest · Sunset · Ruby · Sand · Lavender · Silbermuschel · High contrast |
+| **Language** | German or English |
+| **Output device** | choose device, reload list |
+| **Stations and logos** | show station logos, choose and open the logo folder |
+| **Station folders** | create and delete folders |
+| **Mini player** | always on top |
+| **Introduction** | show the guided tour on start, or start it now |
+| **License** | enter GLX token, status, valid until |
+| **Updates** | check on start, digitally signed updates |
+
+### 📖 Help and guided tour
+
+- **Guided tour** on start: menu, station database, favorites, station folders, station logos, own stations and playlists
+- **Help with 16 topics** and search: First steps · Output device · Guided tour · Favorites · Own stations and playlists · Station folders · External radio stations · Player and display · Equalizer · Mini equalizer · Mini player · Backup and restore · Settings · Trial and license · Updates · Keyboard shortcuts
+
+### 🤝 Working together
+
+- **GLX Radio for Nextcloud:** GLX Radio Windows grew out of the Nextcloud app and can do everything it can. The Nextcloud app's backup file loads directly, so favorites and folders move from the cloud to your PC.
+- **Backup and moving:** save all favorites with folders to a file and load them on another PC. Your data stays on your PC; no account needed.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)

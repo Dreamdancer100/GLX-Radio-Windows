@@ -108,6 +108,104 @@ Du kannst GLX Radio 14 Tage lang mit allen Funktionen kostenlos testen. Danach b
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Stand: GLX Radio Windows **0.2.1** vom 10.12.2026.
+
+### 📻 3 Player-Arten
+
+| Player | So sieht er aus | Besonderheiten |
+|---|---|---|
+| **Großes Fenster** | In Kästen aufgeteilt: Player, Senderliste, Sender-Infos, Meist gespielt | Logo, Sendername, laufender Titel, Vor/Zurück durch die Favoriten, Ton aus, Lautstärke, Mini-Equalizer |
+| **Mini-Player** | Kleines Fenster, überall anfassbar und verschiebbar | „Immer im Vordergrund“ per Nadel, Favoritenliste zum Aufklappen, Ausgabegerät über das Lautsprecher-Symbol, merkt sich seinen Platz |
+| **Balken** (Leisten-Player) | Mini-Player an den oberen Bildschirmrand ziehen | Schmale Leiste oben, hält sich den Platz frei wie die Taskleiste. Nach unten ziehen löst ihn wieder |
+
+Mini-Player und Balken sind Fernbedienungen: Der Ton läuft im Hauptfenster weiter, auch wenn du sie schließt. Alle drei zeigen Empfangsdaten (Bitrate, Codec, Land, Genre) und beim Laden einen Ring ums Senderlogo.
+
+**Mini-Equalizer:** Kleine Balken unter Zurück, Play und Weiter zeigen die echten Pegel der Musik, links Bässe, in der Mitte Mitten, rechts Höhen, in der Farbe des Designs.
+
+### 🔎 Sender finden
+
+- **Suche** nach Sendername oder Genre (zum Beispiel Rock, Jazz, Schlager, Nachrichten) in deinen Favoriten und in der freien Senderdatenbank **radio-browser.info** mit über 40.000 Sendern weltweit
+- **Externe Radiosender:** die beliebtesten deutschen Sender live aus der Datenbank, mit eigener Suche und „Mehr laden“
+- **10 Startsender** sind beim ersten Start schon da: 1LIVE · NDR 2 · Radio Hamburg · N-JOY · SWR3 · Bayern 3 · Antenne Bayern · Deutschlandfunk · radio ffn · bigFM
+
+### ⭐ Favoriten, Ordner und eigene Sender
+
+- **Favoriten** per Stern, Reihenfolge selbst festlegen. Vor und Zurück blättern genau in dieser Reihenfolge.
+- **Sender-Ordner** zum Sortieren, zum Beispiel nach Musikrichtung, Region oder Stimmung. Sie erscheinen links in der Seitenleiste, „Favoriten“ zeigt weiter alle Sender.
+- **Eigene Sender** mit Stream-Link. Direkte Ströme wie MP3 oder AAC und diese Wiedergabelisten löst GLX Radio selbst auf:
+
+| Format | Endung |
+|---|---|
+| M3U | `.m3u` |
+| M3U8 | `.m3u8` |
+| PLS | `.pls` |
+| ASX | `.asx` |
+| XSPF | `.xspf` |
+
+- **Playlisten laden:** eine m3u-, m3u8- oder pls-Datei mit vielen Sendern über Datei, links über „Importieren“ oder einfach ins Fenster ziehen. Alle Sender kommen in einen Ordner mit dem Namen der Datei, doppelte werden ausgelassen.
+- **Sender-Logos:** GLX Radio sucht das Logo selbst (in radio-browser.info und auf der Webseite des Senders) und legt es im Logo-Ordner ab. Alternativ: Bild-Link, Bild vom PC oder ein Bild aus deinem Logo-Ordner. Ohne Logos zeigt GLX Radio den Anfangsbuchstaben auf einer Farbfläche.
+
+### ℹ️ Sender-Infos und Statistik
+
+- **Sender-Infos:** Genre, Bitrate, Codec, Land, Sprache und Zustand der Verbindung
+- **Meist gespielt:** deine häufigsten Sender mit Zähler
+- **Wiederanschluss:** Bricht der Strom ab, verbindet sich GLX Radio von selbst neu
+
+### 🎚️ Equalizer
+
+- **10 Bänder:** 31 Hz · 62 Hz · 125 Hz · 250 Hz · 500 Hz · 1 kHz · 2 kHz · 4 kHz · 8 kHz · 16 kHz, je ±12 dB
+- **Vorverstärkung**
+- **11 Vorgaben:** Flach · Rock · Pop · Jazz · Klassik · Dance · Bass-Anhebung · Höhen-Anhebung · Sprache · Loudness · Nachtmodus
+- **Eigene Vorgaben** unter eigenem Namen speichern
+
+### 🔊 Ausgabegerät
+
+Lautsprecher, Kopfhörer, Bluetooth, HDMI oder USB, in den Einstellungen und im Mini-Player und Balken über das Lautsprecher-Symbol. GLX Radio merkt sich das Gerät, spielt beim Abziehen über das Standardgerät weiter und schaltet von selbst zurück, sobald es wieder da ist.
+
+### ⌨️ Bedienung
+
+| Taste | Wirkung |
+|---|---|
+| Leertaste | Abspielen / Pause |
+| Strg+→ / Strg+← | Nächster / vorheriger Favorit |
+| M | Ton aus / an |
+| Strg+N | Eigener Sender |
+| Strg+F | Suche |
+| F1 | Hilfe |
+| Esc | Menü oder Dialog schließen |
+
+Dazu die **Mediatasten** der Tastatur und die **Wiedergabeanzeige von Windows** mit Sender und Titel.
+
+### ⚙️ Einstellungen (9 Seiten)
+
+| Seite | Was du einstellst |
+|---|---|
+| **Design** | 12 Designs: GLX Neon · Dunkel · Hell · Schwarz · Ozean · Wald · Abendrot · Rubin · Sand · Lavendel · Silbermuschel · Hoher Kontrast |
+| **Sprache** | Deutsch oder Englisch |
+| **Ausgabegerät** | Gerät wählen, Liste neu laden |
+| **Sender und Logos** | Sender-Logos zeigen, Logo-Ordner wählen und öffnen |
+| **Sender-Ordner** | Ordner anlegen und löschen |
+| **Mini-Player** | Immer im Vordergrund |
+| **Einführung** | Einführungs-Rundgang beim Start zeigen oder jetzt starten |
+| **Lizenz** | GLX-Token eintragen, Status, Gültig bis |
+| **Updates** | Suche beim Start, digital unterschriebene Updates |
+
+### 📖 Hilfe und Rundgang
+
+- **Einführungs-Rundgang** beim Start: Menü, Senderdatenbank, Favoriten, Sender-Ordner, Sender-Logos, eigene Sender und Playlisten
+- **Hilfe mit 16 Themen** und Suche: Erste Schritte · Ausgabegerät · Einführungs-Rundgang · Favoriten · Eigene Sender und Playlisten · Sender-Ordner · Externe Radiosender · Player und Anzeige · Equalizer · Mini-Equalizer · Mini-Player · Sichern und Laden · Einstellungen · Testzeit und Lizenz · Updates · Tastenkürzel
+
+### 🤝 Zusammenspiel
+
+- **GLX Radio für Nextcloud:** GLX Radio Windows ist aus der Nextcloud-App entstanden und kann alles, was sie kann. Die Sicherungsdatei der Nextcloud-App lässt sich direkt laden, so ziehen Favoriten und Ordner aus der Cloud auf den PC um.
+- **Sichern und Umziehen:** Alle Favoriten mit Ordnern in eine Datei sichern und auf einem anderen PC wieder laden. Deine Daten bleiben auf deinem PC, ein Konto brauchst du nicht.
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Systemanforderungen
 
 - Windows 10 oder Windows 11 (64-Bit)
